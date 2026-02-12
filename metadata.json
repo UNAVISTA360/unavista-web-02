@@ -1,0 +1,7 @@
+{
+  "name": "UNAVISTA - Fotografía y Video Profesional",
+  "description": "Sitio web premium para servicios de fotografía, video drone FPV y tours 360, con asistente de consultoría creativa impulsado por IA.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
